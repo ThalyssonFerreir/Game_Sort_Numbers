@@ -1,4 +1,8 @@
-body{
+.fundo{
     background-color: rgb(43, 50, 56);
     overflow: hidden;
+}
+
+input{
+    height: 35px;
 }

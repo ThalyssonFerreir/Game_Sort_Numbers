@@ -1,0 +1,6 @@
+.fundoInicio{
+    overflow: hidden;
+    background-image: linear-gradient(to right, rgb(43, 50, 56) 60%, rgb(170, 3, 3));
+    width: 100vw;
+    height: 100vh;
+}   
